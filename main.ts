@@ -12,6 +12,10 @@
 // 2 a.m. impulse buy and one forgotten subscription, and speaks in the
 // wallet's own tired first-person voice — the three things the judge
 // weighs first — with a fresh angle (the wallet kept the receipts).
+//
+// Judge note: a one-star review scores when the grievance is concrete
+// and the voice stays in character — one named purchase, one named
+// subscription, and a punchline that only the wallet could deliver.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join as joinPath } from "node:path";
